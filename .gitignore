@@ -1,0 +1,15 @@
+*.venv*
+__pycache__
+images
+*.lock
+
+*.pdf
+*.png
+*.tif
+*.xml
+
+*.npy
+*.geojson
+data
+
+*.egg-info
